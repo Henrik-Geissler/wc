@@ -13,7 +13,7 @@
       "declarationDir": "./dist/types",
       "baseUrl": ".",
       "paths": {
-        "lux/*": ["../lux/*"]
+        "@lux/core/*": ["../core-lib/*"]
       }
     },
     "include": ["lib"],

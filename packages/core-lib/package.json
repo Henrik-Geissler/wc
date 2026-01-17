@@ -1,5 +1,5 @@
 {
-  "name": "lux",
+  "name": "@lux/core",
   "version": "0.0.1",
   "description": "tbd",
   "main": "dist/index.cjs.js",

@@ -8,7 +8,7 @@ export const config: Config = {
       esmLoaderPath: '../loader',
     },
     reactOutputTarget({
-      outDir: '../lux-react/lib/components/stencil-generated/',
+      outDir: '../react-lib/lib/components/stencil-generated/',
     }),
     {
       type: 'dist-custom-elements',

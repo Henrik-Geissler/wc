@@ -2,12 +2,25 @@
   "name": "lux",
   "version": "0.0.1",
   "private": true,
+  "engines": {
+    "node": ">=25.0.0" 
+  },
   "workspaces": [
     "packages/*",
     "examples/*"
   ],
+  "scripts": { 
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "format": "prettier --write .",
+    "dev": "concurrently --names \"lux,react,angular,jquery\" --prefix-colors \"yellow,green,magenta,blue\" \"npm run dev --workspace=packages/lux\" \"npm run dev --workspace=examples/react-app\" \"npm run dev --workspace=examples/angular-app\" \"npm run dev --workspace=examples/jquery-app\"",
+    "storybook": "npm run storybook --workspace=packages/lux",
+    "build:storybook": "npm run build:storybook --workspace=packages/lux"
+  },
   "devDependencies": {
     "@types/node": "^25.0.9",
+    "concurrently": "^9.2.1",
     "lerna": "^9.0.3",
     "typescript": "^5.9.3"
   }

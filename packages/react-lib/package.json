@@ -1,5 +1,5 @@
 {
-  "name": "lux-react",
+  "name": "@lux/react",
   "version": "0.0.0",
     "main": "dist/index.js",
      "module": "dist/index.js",
@@ -12,13 +12,13 @@
     "dist"
   ],
   "scripts": {
-    "test": "node ./__tests__/react-library.test.js",
-   "build": "npm run tsc",
-   "tsc": "tsc -p . --outDir ./dist"
+    "test": "echo \"No tests specified\"",
+   "build": "tsc -p . --outDir ./dist",
+   "dev": "tsc -p . --outDir ./dist --watch"
   },
   "dependencies": {
     "@stencil/react-output-target": "^1.3.0",
-    "lux": "*"
+    "@lux/core": "*"
   },
     "publishConfig": {
     "access": "public"

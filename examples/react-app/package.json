@@ -6,13 +6,14 @@
   "scripts": {
     "dev": "vite --open",
     "build": "tsc -b && vite build",
+    "test": "echo \"No tests specified\"",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
     "react": "^19.2.0",
     "react-dom": "^19.2.0", 
-    "lux-react": "*"
+    "@lux/react": "*"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
