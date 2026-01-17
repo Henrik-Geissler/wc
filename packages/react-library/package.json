@@ -1,0 +1,26 @@
+{
+  "name": "lux-react",
+  "version": "0.0.0",
+    "main": "dist/index.js",
+     "module": "dist/index.js",
+    "types": "dist/types/index.d.ts",
+  "directories": {
+    "lib": "lib",
+    "test": "__tests__"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "test": "node ./__tests__/react-library.test.js",
+   "build": "npm run tsc",
+   "tsc": "tsc -p . --outDir ./dist"
+  },
+  "dependencies": {
+    "@stencil/react-output-target": "^1.3.0",
+      "stencil-library": "*"
+  },
+    "publishConfig": {
+    "access": "public"
+   }
+}
