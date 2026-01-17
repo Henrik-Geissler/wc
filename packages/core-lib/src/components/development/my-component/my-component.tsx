@@ -1,6 +1,18 @@
 import { Component, Prop } from '@stencil/core';
 import { format } from '../../../utils/utils';
 
+/** 
+ * My Component
+ * @description My Component is a component that displays a message
+ * @example
+ * <my-component first="John" last="Doe">
+ *   <span slot="middle">middle</span>
+ * </my-component>
+ * @example
+ * <my-component first="John" last="Doe" />
+ * @slot middle - The middle slot
+ * @experimental
+ */
 @Component({
   tag: 'my-component',
   styleUrl: 'my-component.css',
@@ -14,6 +26,7 @@ export class MyComponent {
 
   /**
    * The middle name
+   * @deprecated Use the slot instead
    */
   @Prop() middle: string;
 

@@ -8,6 +8,10 @@ export const config: Config = {
       esmLoaderPath: '../loader',
       empty: false,
     },
+    {
+      type: 'docs-json',
+      file: './custom-elements.json',
+    },
     reactOutputTarget({
       outDir: '../react-lib/lib/components/stencil-generated/', 
       customElementsDir: 'components',  
