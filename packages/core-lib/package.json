@@ -14,7 +14,7 @@
       "require": "./dist/lux/lux.cjs.js",
       "types": "./dist/types/index.d.ts"
     },
-    "./dist/components/*": {
+    "./components/*.js": {
       "import": "./dist/components/*.js",
       "require": "./dist/components/*.js",
       "types": "./dist/components/*.d.ts"
