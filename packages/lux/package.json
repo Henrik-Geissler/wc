@@ -1,5 +1,5 @@
 {
-  "name": "stencil-library",
+  "name": "lux",
   "version": "0.0.1",
   "description": "Stencil Component Starter",
   "main": "dist/index.cjs.js",
@@ -7,11 +7,11 @@
   "types": "dist/types/index.d.ts",
   "collection": "dist/collection/collection-manifest.json",
   "collection:main": "dist/collection/index.js",
-  "unpkg": "dist/stencil-library/stencil-library.esm.js",
+  "unpkg": "dist/lux/lux.esm.js",
   "exports": {
     ".": {
-      "import": "./dist/stencil-library/stencil-library.esm.js",
-      "require": "./dist/stencil-library/stencil-library.cjs.js"
+      "import": "./dist/lux/lux.esm.js",
+      "require": "./dist/lux/lux.cjs.js"
     },
     "./my-component": {
       "import": "./dist/components/my-component.js",

@@ -10,7 +10,11 @@
       "skipLibCheck": true,
       "jsx": "react",
       "allowSyntheticDefaultImports": true,
-      "declarationDir": "./dist/types"
+      "declarationDir": "./dist/types",
+      "baseUrl": ".",
+      "paths": {
+        "lux/*": ["../lux/*"]
+      }
     },
     "include": ["lib"],
     "exclude": ["node_modules"]
