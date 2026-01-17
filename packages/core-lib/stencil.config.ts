@@ -6,6 +6,7 @@ export const config: Config = {
     {
       type: 'dist',
       esmLoaderPath: '../loader',
+      empty: false,
     },
     reactOutputTarget({
       outDir: '../react-lib/lib/components/stencil-generated/',
@@ -14,6 +15,7 @@ export const config: Config = {
       type: 'dist-custom-elements',
       customElementsExportBehavior: 'auto-define-custom-elements',
       externalRuntime: false,
+      empty: false,
     },
     {
       type: 'docs-readme',

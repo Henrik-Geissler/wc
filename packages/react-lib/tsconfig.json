@@ -11,10 +11,7 @@
       "jsx": "react",
       "allowSyntheticDefaultImports": true,
       "declarationDir": "./dist/types",
-      "baseUrl": ".",
-      "paths": {
-        "@lux/core/*": ["../core-lib/*"]
-      }
+      "baseUrl": "."
     },
     "include": ["lib"],
     "exclude": ["node_modules"]
