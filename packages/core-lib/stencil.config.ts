@@ -9,7 +9,8 @@ export const config: Config = {
       empty: false,
     },
     reactOutputTarget({
-      outDir: '../react-lib/lib/components/stencil-generated/',
+      outDir: '../react-lib/lib/components/stencil-generated/', 
+      customElementsDir: 'components', 
     }),
     {
       type: 'dist-custom-elements',
