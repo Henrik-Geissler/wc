@@ -3,11 +3,11 @@
   "version": "0.0.1",
   "private": true,
   "engines": {
-    "node": ">=25.0.0" 
+    "node": ">=24.0.0" 
   },
   "workspaces": [
     "packages/*",
-    "examples/*"
+    "apps/*"
   ],
   "scripts": { 
     "build": "npm run build --workspaces",

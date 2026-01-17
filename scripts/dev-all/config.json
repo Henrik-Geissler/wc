@@ -9,7 +9,7 @@
       "color": "magenta"
     },
     {
-      "workspace": "examples/react-app",
+      "workspace": "apps/react-app",
       "color": "green"
     }
   ]
