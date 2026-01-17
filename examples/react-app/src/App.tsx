@@ -18,7 +18,10 @@ function App() {
       </div>
       <h1>Vite + React</h1>
       <div className="card">
-      <MyComponent first="Your" last="Name" />
+      <MyComponent first="with" last="Input from React" >
+        {"slot a"}
+        {/* <MyComponent.middle>{"slot b"}</MyComponent.middle> */}
+        </MyComponent>
         
       </div>
     </>

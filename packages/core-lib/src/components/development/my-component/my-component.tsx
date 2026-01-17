@@ -1,4 +1,4 @@
-import { Component, Prop, h } from '@stencil/core';
+import { Component, Prop } from '@stencil/core';
 import { format } from '../../../utils/utils';
 
 @Component({
@@ -27,6 +27,6 @@ export class MyComponent {
   }
 
   render() {
-    return <div>powered by lux, {this.getText()}</div>;
+    return <div><slot>default</slot> powered<slot name="middle"> middle </slot> by <b>lux</b> {this.getText()}</div>;
   }
 }
