@@ -8,7 +8,6 @@ export const config: Config = {
       esmLoaderPath: '../loader',
     },
     reactOutputTarget({
-      hydrateModule: '../lux-react/lib/components/stencil-generated/index.tsx',
       outDir: '../lux-react/lib/components/stencil-generated/',
     }),
     {
