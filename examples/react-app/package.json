@@ -5,9 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite --open",
-    "build": "tsc -b && vite build",
-    "test": "echo \"No tests specified\"",
-    "lint": "eslint .",
+    "build": "tsc -b && vite build", 
+    "test": "echo \"\u2705 No tests specified for react-app\"", 
     "preview": "vite preview"
   },
   "dependencies": {

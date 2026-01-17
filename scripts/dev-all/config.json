@@ -1,0 +1,16 @@
+{
+  "workspaces": [
+    {
+      "workspace": "packages/core-lib",
+      "color": "yellow"
+    },
+    {
+      "workspace": "packages/react-lib",
+      "color": "orange"
+    },
+    {
+      "workspace": "examples/react-app",
+      "color": "green"
+    }
+  ]
+}

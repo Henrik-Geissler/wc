@@ -12,7 +12,7 @@
     "dist"
   ],
   "scripts": {
-    "test": "echo \"No tests specified\"",
+    "test": "echo \"\u2705 No tests specified for react-lib\"",
    "build": "tsc -p . --outDir ./dist",
    "dev": "tsc -p . --outDir ./dist --watch"
   },

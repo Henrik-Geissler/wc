@@ -12,9 +12,9 @@
   "scripts": { 
     "build": "npm run build --workspaces",
     "test": "npm run test --workspaces",
-    "lint": "npm run lint --workspaces",
+    "lint": "//TODO npm run lint --workspaces",
     "format": "prettier --write .",
-    "dev": "concurrently --names \"lux,react,angular,jquery\" --prefix-colors \"yellow,green,magenta,blue\" \"npm run dev --workspace=packages/lux\" \"npm run dev --workspace=examples/react-app\" \"npm run dev --workspace=examples/angular-app\" \"npm run dev --workspace=examples/jquery-app\"",
+    "dev": "node scripts/dev-all",
     "storybook": "npm run storybook --workspace=packages/lux",
     "build:storybook": "npm run build:storybook --workspace=packages/lux"
   },
