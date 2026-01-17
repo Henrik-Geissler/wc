@@ -11,6 +11,10 @@
     {
       "workspace": "apps/react-app",
       "color": "green"
+    },
+    {
+      "workspace": "apps/storybook",
+      "color": "blue"
     }
   ]
 }
