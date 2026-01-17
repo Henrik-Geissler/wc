@@ -6,7 +6,7 @@
     },
     {
       "workspace": "packages/react-lib",
-      "color": "orange"
+      "color": "magenta"
     },
     {
       "workspace": "examples/react-app",
