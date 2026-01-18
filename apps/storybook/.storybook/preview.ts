@@ -10,6 +10,17 @@ const preview: Preview = {
        date: /Date$/i,
       },
     },
+    backgrounds: {
+      options: {
+        light: { name: 'Light', value: '#ffffff' },
+        dark: { name: 'Dark', value: '#333333' },
+        gray: { name: 'Gray', value: '#808080' },
+      },
+      default: 'light',
+    },
+    actions: {
+      handles: ['click', 'change', 'input'],
+    },
     a11y: {
       // TODO: 'error' - fail CI on a11y violations
       test: 'todo'
@@ -17,6 +28,9 @@ const preview: Preview = {
     docs: {
       autodocs: true,
     },
+  },
+  initialGlobals: {
+    backgrounds: { value: 'light' }
   },
 };
 
