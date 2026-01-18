@@ -12,7 +12,7 @@ import { format } from '../../../utils/utils';
  * <lux-component first="John" last="Doe" />
  * @slot middle - The middle slot
  * @experimental
- * @internal
+ * //(at)internal literally removes the component from the docs
  * @deprecated
  * @categary Development (overrides folder name)
  * @tags Development idk tbd

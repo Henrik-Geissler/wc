@@ -1,6 +1,6 @@
 import type { Preview } from '@storybook/web-components-vite'
 import { setCustomElementsManifest } from '@storybook/web-components-vite';
-import customElements from '../custom-elements.json';
+import customElements from '../src/generated-custom-elements/custom-elements.json';
 
 const preview: Preview = {
   parameters: {

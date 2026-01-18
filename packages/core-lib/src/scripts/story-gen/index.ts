@@ -14,13 +14,13 @@ export default (docs) => {
     for (const c of docs.components) {
       const file = path.join(outDir, `${c.tag}.mdx`);
 
-      const content = `
-import { Meta } from '@storybook/blocks';
+      const content = `import { Meta } from '@storybook/addon-docs/blocks';
 
-<Meta
-title="Components/${c.tag}"
-of="${c.tag}"
-/>
+<Meta title="Components/${c.tag}" />
+
+# ${c.tag}
+
+<${c.tag}></${c.tag}>
 `;
 
       fs.writeFileSync(file, content.trim() + '\n');

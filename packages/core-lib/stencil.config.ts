@@ -17,7 +17,7 @@ export const config: Config = {
     },
     {
       type: 'docs-json',
-      file: '../../apps/storybook/custom-elements.json',
+      file: '../../apps/storybook/src/generated-custom-elements/custom-elements.json',
     },
     {
       type: 'docs-readme',
