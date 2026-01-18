@@ -1,5 +1,5 @@
  
-import type { Meta } from '@storybook/web-components';
+import type { Meta } from '@storybook/web-components-vite';
 
 export default {
   title: 'Components',

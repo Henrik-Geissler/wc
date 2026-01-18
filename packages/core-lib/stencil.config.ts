@@ -1,5 +1,6 @@
 import { Config } from '@stencil/core'; 
 import { reactOutputTarget } from '@stencil/react-output-target';
+import storyGenerator from './src/scripts/story-gen';
 export const config: Config = {
   namespace: 'lux',
   outputTargets: [
@@ -24,6 +25,10 @@ export const config: Config = {
     { 
         type: 'docs-vscode',
         file: '../../.vscode/custom-elements.json',
+    },
+    {
+      type: 'docs-custom',
+      generator: storyGenerator,
     },
     {
       type: 'www',

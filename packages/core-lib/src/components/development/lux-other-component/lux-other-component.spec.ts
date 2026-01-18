@@ -1,10 +1,10 @@
 import { newSpecPage } from '@stencil/core/testing';
-import { MyComponent } from './lux-other-component';
+import { LuxOtherComponent } from './lux-other-component';
 
 describe('lux-component', () => {
   it('renders', async () => {
     const { root } = await newSpecPage({
-      components: [MyComponent],
+      components: [LuxOtherComponent],
       html: '<lux-component></lux-component>',
     });
     expect(root).toEqualHtml(`
@@ -20,7 +20,7 @@ describe('lux-component', () => {
 
   it('renders with values', async () => {
     const { root } = await newSpecPage({
-      components: [MyComponent],
+      components: [LuxOtherComponent],
       html: `<lux-component first="Stencil" middle="'Don't call me a framework'" last="JS"></lux-component>`,
     });
     expect(root).toEqualHtml(`

@@ -6,7 +6,7 @@ import { format } from '../../../utils/utils';
   styleUrl: 'lux-other-component.css',
   shadow: true,
 })
-export class MyComponent {
+export class LuxOtherComponent {
   /**
    * The first name
    */

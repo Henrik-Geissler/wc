@@ -12,13 +12,20 @@ import { format } from '../../../utils/utils';
  * <lux-component first="John" last="Doe" />
  * @slot middle - The middle slot
  * @experimental
+ * @internal
+ * @deprecated
+ * @categary Development (overrides folder name)
+ * @tags Development idk tbd
+ * @since 0.0.1
+ * @support https://www.john-doe.com/support
+ * @contributors John Doe, Jane Doe 
  */
 @Component({
   tag: 'lux-component',
   styleUrl: 'lux-component.css',
   shadow: true,
 })
-export class MyComponent {
+export class LuxComponent {
   /**
    * The first name
    */
