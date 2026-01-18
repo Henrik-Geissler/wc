@@ -2,8 +2,8 @@ import { Component, Prop } from '@stencil/core';
 import { format } from '../../../utils/utils';
 
 @Component({
-  tag: 'my-other-component',
-  styleUrl: 'my-other-component.css',
+  tag: 'lux-other-component',
+  styleUrl: 'lux-other-component.css',
   shadow: true,
 })
 export class MyComponent {

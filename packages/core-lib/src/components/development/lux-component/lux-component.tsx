@@ -5,17 +5,17 @@ import { format } from '../../../utils/utils';
  * My Component
  * @description My Component is a component that displays a message
  * @example
- * <my-component first="John" last="Doe">
+ * <lux-component first="John" last="Doe">
  *   <span slot="middle">middle</span>
- * </my-component>
+ * </lux-component>
  * @example
- * <my-component first="John" last="Doe" />
+ * <lux-component first="John" last="Doe" />
  * @slot middle - The middle slot
  * @experimental
  */
 @Component({
-  tag: 'my-component',
-  styleUrl: 'my-component.css',
+  tag: 'lux-component',
+  styleUrl: 'lux-component.css',
   shadow: true,
 })
 export class MyComponent {
