@@ -10,7 +10,7 @@ export const config: Config = {
     },
     {
       type: 'docs-json',
-      file: './custom-elements.json',
+      file: '../../apps/storybook/custom-elements.json',
     },
     reactOutputTarget({
       outDir: '../react-lib/lib/components/stencil-generated/', 

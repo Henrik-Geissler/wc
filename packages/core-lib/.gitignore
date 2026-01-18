@@ -2,8 +2,6 @@ dist/
 www/
 loader/
 src/components.d.ts
-custom-elements.json
-custom-elements.d.ts
 
 *~
 *.sw[mnpcod]

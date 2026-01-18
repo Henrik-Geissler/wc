@@ -1,3 +1,5 @@
 node_modules
 *storybook.log
 storybook-static
+custom-elements.json
+custom-elements.d.ts
