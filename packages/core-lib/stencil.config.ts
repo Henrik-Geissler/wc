@@ -32,6 +32,12 @@ export const config: Config = {
   ],
   testing: {
     browserHeadless: "shell",
+    browserArgs: [
+      '--disable-breakpad',
+      '--disable-features=MetricsReporting,Crashpad',
+      '--disable-extensions',
+      '--no-default-browser-check',
+    ],
   }, 
   globalScript: 'src/utils/autoStart.ts'
 };

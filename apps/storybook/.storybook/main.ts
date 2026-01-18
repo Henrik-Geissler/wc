@@ -23,8 +23,8 @@ const config: StorybookConfig = {
     getAbsolutePath('@storybook/addon-docs')
   ],
   "framework": {name: getAbsolutePath('@storybook/web-components-vite'), options: {} },
-  "docs": {
-    autodocs: 'tag',
+  core: {
+    disableTelemetry: true,
   },
 };
 export default config;
