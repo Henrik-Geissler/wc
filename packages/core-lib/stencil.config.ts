@@ -9,26 +9,30 @@ export const config: Config = {
       empty: false,
     },
     {
-      type: 'docs-json',
-      file: '../../apps/storybook/custom-elements.json',
-    },
-    reactOutputTarget({
-      outDir: '../react-lib/lib/components/stencil-generated/', 
-      customElementsDir: 'components',  
-    }),
-    {
       type: 'dist-custom-elements',
       customElementsExportBehavior: 'auto-define-custom-elements',
       externalRuntime: false,
       empty: false,
     },
     {
+      type: 'docs-json',
+      file: '../../apps/storybook/custom-elements.json',
+    },
+    {
       type: 'docs-readme',
+    },
+    { 
+        type: 'docs-vscode',
+        file: '../../.vscode/custom-elements.json',
     },
     {
       type: 'www',
       serviceWorker: null, 
     },
+    reactOutputTarget({
+      outDir: '../react-lib/lib/components/stencil-generated/', 
+      customElementsDir: 'components',  
+    }),
   ],
   testing: {
     browserHeadless: "shell",

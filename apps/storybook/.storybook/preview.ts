@@ -1,6 +1,6 @@
 import type { Preview } from '@storybook/web-components-vite'
 import { setCustomElementsManifest } from '@storybook/web-components';
-import customElements from '../../packages/core-lib/custom-elements.json';
+import customElements from '../custom-elements.json';
 
 const preview: Preview = {
   parameters: {
@@ -12,9 +12,7 @@ const preview: Preview = {
     },
 
     a11y: {
-      // 'todo' - show a11y violations in the test UI only
-      // 'error' - fail CI on a11y violations
-      // 'off' - skip a11y checks entirely
+      // TODO: 'error' - fail CI on a11y violations
       test: 'todo'
     }
   },
