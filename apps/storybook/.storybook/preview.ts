@@ -1,5 +1,5 @@
 import type { Preview } from '@storybook/web-components-vite'
-import { setCustomElementsManifest } from '@storybook/web-components';
+import { setCustomElementsManifest } from '@storybook/web-components-vite';
 import customElements from '../custom-elements.json';
 
 const preview: Preview = {
@@ -10,12 +10,15 @@ const preview: Preview = {
        date: /Date$/i,
       },
     },
-
     a11y: {
       // TODO: 'error' - fail CI on a11y violations
       test: 'todo'
-    }
+    },
+    docs: {
+      autodocs: true,
+    },
   },
 };
 
+setCustomElementsManifest(customElements);
 export default preview;
