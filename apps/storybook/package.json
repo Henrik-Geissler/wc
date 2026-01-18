@@ -9,9 +9,12 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "storybook dev -p 6006",
-    "build": "storybook build"
+    "build": "storybook build",
+    "generate:cem": "cem analyze",
+    "watch:cem": "cem analyze --watch"
   },
-  "devDependencies": {
+  "dependencies": {
+    "@lux/core-lib": "*",
     "@chromatic-com/storybook": "^5.0.0",
     "@storybook/addon-a11y": "^10.1.11",
     "@storybook/addon-docs": "^10.1.11",
@@ -25,5 +28,8 @@
     "storybook-addon-pseudo-states": "^10.1.11",
     "storybook-addon-tag-badges": "^3.0.4",
     "vitest": "^4.0.17"
+  },
+  "devDependencies": {
+    "@custom-elements-manifest/analyzer": "^0.10.0"
   }
 }

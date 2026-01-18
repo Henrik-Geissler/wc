@@ -1,6 +1,10 @@
-import type { Preview } from '@storybook/web-components-vite'
-import { setCustomElementsManifest } from '@storybook/web-components-vite';
-import customElements from '../src/generated-custom-elements/custom-elements.json';
+import type { Preview } from '@storybook/web-components'
+import { getCustomElements, setCustomElementsManifest } from '@storybook/web-components';
+import customElementsManifest from '../src/generated-custom-elements/custom-elements.json';
+
+
+setCustomElementsManifest(customElementsManifest);
+
 
 const preview: Preview = {
   parameters: {
@@ -27,6 +31,7 @@ const preview: Preview = {
     },
     docs: {
       autodocs: true,
+      //customElements
     },
   },
   initialGlobals: {
@@ -34,5 +39,7 @@ const preview: Preview = {
   },
 };
 
-setCustomElementsManifest(customElements);
+console.log('CE JSON loaded:', getCustomElements());
+
+ 
 export default preview;

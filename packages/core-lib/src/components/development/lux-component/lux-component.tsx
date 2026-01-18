@@ -11,9 +11,9 @@ import { format } from '../../../utils/utils';
  * @example
  * <lux-component first="John" last="Doe" />
  * @slot middle - The middle slot
- * @experimental
+ * //(at)experimental
  * //(at)internal literally removes the component from the docs
- * @deprecated
+ * //(at)deprecated
  * @categary Development (overrides folder name)
  * @tags Development idk tbd
  * @since 0.0.1
